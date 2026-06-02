@@ -1,2 +1,4 @@
 Version: 2.0.0 (feature version)
 Mood log enabled: true
+Version: 1.1.0 (main update)
+New security feature: enabled
